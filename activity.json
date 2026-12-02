@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T08:17:21+00:00",
+  "generated_at": "2026-12-02T10:17:19+00:00",
   "project": {
     "title": "SAST Research Platform",
     "subtitle": "Private-source security research project",
@@ -10,10 +10,7 @@
     "stack": [
       "Python",
       "Tree-sitter",
-      "PostgreSQL",
-      "FastAPI",
-      "React",
-      "TypeScript"
+      "PostgreSQL"
     ],
     "milestones": [
       {
@@ -38,11 +35,11 @@
       },
       {
         "title": "Query Engine v1.0",
-        "status": "completed"
+        "status": "in_progress"
       },
       {
         "title": "CST Explorer and research interface",
-        "status": "in_progress"
+        "status": "planned"
       },
       {
         "title": "MVP release",
@@ -135,10 +132,10 @@
     ]
   },
   "metrics": {
-    "commits_seen": 99,
+    "commits_seen": 100,
     "commits_in_main": 65,
-    "active_branches": 3,
-    "last_commit_date": "2026-12-01",
+    "active_branches": 4,
+    "last_commit_date": "2026-12-02",
     "weeks": [
       {
         "week": "2026-09-14",
@@ -197,7 +194,7 @@
       },
       {
         "week": "2026-11-30",
-        "development": 5,
+        "development": 6,
         "main": 0
       }
     ]
