@@ -10,7 +10,10 @@
     "stack": [
       "Python",
       "Tree-sitter",
-      "PostgreSQL"
+      "PostgreSQL",
+      "FastAPI",
+      "React",
+      "TypeScript"
     ],
     "milestones": [
       {
@@ -35,11 +38,11 @@
       },
       {
         "title": "Query Engine v1.0",
-        "status": "in_progress"
+        "status": "completed"
       },
       {
         "title": "CST Explorer and research interface",
-        "status": "planned"
+        "status": "in_progress"
       },
       {
         "title": "MVP release",
