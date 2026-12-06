@@ -18,7 +18,7 @@ Quaero is an independent, private-source project under active development.
 
 ## Technology
 
-Python · Tree-sitter · PostgreSQL · Docker
+Python · Tree-sitter · PostgreSQL · FastAPI · TypeScript · React
 
 ## Source code
 
