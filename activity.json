@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T22:17:19+00:00",
+  "generated_at": "2026-12-21T00:17:18+00:00",
   "project": {
     "title": "SAST Research Platform",
     "subtitle": "Private-source security research project",
@@ -141,11 +141,6 @@
     "last_commit_date": "2026-12-06",
     "weeks": [
       {
-        "week": "2026-09-28",
-        "development": 0,
-        "main": 0
-      },
-      {
         "week": "2026-10-05",
         "development": 0,
         "main": 0
@@ -197,6 +192,11 @@
       },
       {
         "week": "2026-12-14",
+        "development": 0,
+        "main": 0
+      },
+      {
+        "week": "2026-12-21",
         "development": 0,
         "main": 0
       }
